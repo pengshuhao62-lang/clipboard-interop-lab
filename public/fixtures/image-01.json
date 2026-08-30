@@ -1,0 +1,17 @@
+{
+  "id": "image-01",
+  "category": "image",
+  "title": "image fixture 01",
+  "description": "Synthetic image clipboard case.",
+  "plainText": "Image fixture 1",
+  "html": "<p>Image fixture 1: <img alt=\"Synthetic pixel 1\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+  "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=",
+  "expected": {
+    "plainTextSha256": "9ab286f81c39311f21dbb5fa673c3581b79670d5c4e29efb0d092a72d00245eb",
+    "htmlSha256": "ba22a0cebfb51581154a0445c4de91b4b22d6c0c59033f928098d1d864e0c837",
+    "imageSha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

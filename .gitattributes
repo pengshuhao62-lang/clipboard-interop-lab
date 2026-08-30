@@ -1,0 +1,5 @@
+*.json text diff
+*.ts text diff
+*.html text diff
+*.css text diff
+*.md text diff

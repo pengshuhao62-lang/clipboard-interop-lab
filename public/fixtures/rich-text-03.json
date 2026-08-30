@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-03",
+  "category": "rich-text",
+  "title": "rich text fixture 03",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Visit the fictional link.",
+  "html": "<p>Visit <a href=\"https://example.invalid/fixture\">the fictional link</a>.</p>",
+  "expected": {
+    "plainTextSha256": "84f9f560c4c948df745bd458811d737d080003a51a3d431df7fe428674e1b58c",
+    "htmlSha256": "ec592106b7c161c438cf7f57217d476a129dfa7446fee93b62035e6b96a443bb",
+    "linkCount": 1,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

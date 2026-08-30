@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-02",
+  "category": "rich-text",
+  "title": "rich text fixture 02",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Heading",
+  "html": "<h2>Fixture heading</h2><p>Paragraph below the heading.</p>",
+  "expected": {
+    "plainTextSha256": "b34f17f02ecf0307437429f667421d119aaf1bf819694236efe15c538850445c",
+    "htmlSha256": "1be38143b5d3c36fcf1e77e3d85b3134195382f12f81e3abbb98dec04033537f",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

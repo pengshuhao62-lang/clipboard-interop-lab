@@ -1,0 +1,15 @@
+{
+  "id": "table-list-05",
+  "category": "table-list",
+  "title": "table list fixture 05",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "Table and list",
+  "html": "<table><tr><td>A</td><td>B</td></tr></table><ul><li>One</li></ul>",
+  "expected": {
+    "plainTextSha256": "1dbc0214bf82bfa2c900e6f6195bc82d9a4eb4739b0a05284af5f232ec3fd4ab",
+    "htmlSha256": "34b1aa3594be96541815293e0f24c24be072244d60cea542d1241360d683b81c",
+    "linkCount": 0,
+    "tableCount": 1,
+    "listCount": 1
+  }
+}

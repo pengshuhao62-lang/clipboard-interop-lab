@@ -1,0 +1,15 @@
+{
+  "id": "table-list-03",
+  "category": "table-list",
+  "title": "table list fixture 03",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "List",
+  "html": "<ul><li>First</li><li>Second</li><li>Third</li></ul>",
+  "expected": {
+    "plainTextSha256": "6f202f54a7b2d8fe42aa804eabe48ef900cdf73a74c570a47fd1b1a4920a051d",
+    "htmlSha256": "20dfb60c9318eab08be68465c9d95fd078fe8ea5cb19eb8787b44ae6494749df",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 1
+  }
+}

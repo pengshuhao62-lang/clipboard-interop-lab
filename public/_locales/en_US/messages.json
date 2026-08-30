@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "Clipboard Interop Lab" },
+  "extensionDescription": { "message": "A Firefox-first lab for measuring clipboard interoperability and regressions." },
+  "sidebarTitle": { "message": "Clipboard Interop Lab" }
+}

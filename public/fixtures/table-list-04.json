@@ -1,0 +1,15 @@
+{
+  "id": "table-list-04",
+  "category": "table-list",
+  "title": "table list fixture 04",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "Ordered list",
+  "html": "<ol><li>一步</li><li>二步</li></ol>",
+  "expected": {
+    "plainTextSha256": "2ed397442433988af73ea29245c9274d916e905f232f72fda5fbe51227374886",
+    "htmlSha256": "f1ed8562b1c7cde84b925b2a58767d0c717d2f04c30d7d2cacab7ef105cf6ec1",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 1
+  }
+}

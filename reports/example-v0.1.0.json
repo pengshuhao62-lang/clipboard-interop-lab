@@ -1,0 +1,1990 @@
+{
+  "schemaVersion": "0.1",
+  "project": "Clipboard Interop Lab",
+  "browser": {
+    "name": "Firefox",
+    "version": "154.0.1"
+  },
+  "platform": {
+    "name": "macOS",
+    "version": "15.5",
+    "architecture": "arm64"
+  },
+  "summary": {
+    "total": 60,
+    "passed": 28,
+    "content_loss": 24,
+    "format_changed": 7,
+    "permission_blocked": 1,
+    "automation_failed": 0,
+    "test_error": 0,
+    "manual_review": 0
+  },
+  "cases": [
+    {
+      "id": "plain-text-01-async-clipboard-api",
+      "fixtureId": "plain-text-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 27,
+        "plainTextSha256": "e71fa0a4dee43ac234aac1958bbedfc8785d4c0bc3bc2d7442f7e44d2e5f8e41",
+        "htmlLength": 34,
+        "htmlSha256": "bcfbbb38b0f66b757fae890e0acf6250d830f7df0b564e74c2c1572f269809e4",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:22.425Z"
+    },
+    {
+      "id": "plain-text-01-keyboard-copy-paste-textarea",
+      "fixtureId": "plain-text-01",
+      "mode": "keyboard-copy-paste",
+      "target": "textarea",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 27,
+        "plainTextSha256": "e71fa0a4dee43ac234aac1958bbedfc8785d4c0bc3bc2d7442f7e44d2e5f8e41",
+        "htmlLength": 34,
+        "htmlSha256": "bcfbbb38b0f66b757fae890e0acf6250d830f7df0b564e74c2c1572f269809e4",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 27,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 27
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:22.635Z"
+    },
+    {
+      "id": "plain-text-02-async-clipboard-api",
+      "fixtureId": "plain-text-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 13,
+        "plainTextSha256": "15a5f0ffac5682caa903642a25faf999bd881e1206786849d79e92fb5475e47c",
+        "htmlLength": 20,
+        "htmlSha256": "68ef47d692387f24d93628c00844e3db90d29f993c8e281cb0af3f642a57d3ba",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:22.646Z"
+    },
+    {
+      "id": "plain-text-02-keyboard-copy-paste-textarea",
+      "fixtureId": "plain-text-02",
+      "mode": "keyboard-copy-paste",
+      "target": "textarea",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 13,
+        "plainTextSha256": "15a5f0ffac5682caa903642a25faf999bd881e1206786849d79e92fb5475e47c",
+        "htmlLength": 20,
+        "htmlSha256": "68ef47d692387f24d93628c00844e3db90d29f993c8e281cb0af3f642a57d3ba",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 13,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 13
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:22.835Z"
+    },
+    {
+      "id": "plain-text-03-async-clipboard-api",
+      "fixtureId": "plain-text-03",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "76d154468a5d175346de82f47b52fe88116d53ad2509b53bb6cac8d556de1442",
+        "htmlLength": 22,
+        "htmlSha256": "a9cb00f777e882c863840f2c1719d841ec6eedea492382a125b17c14e359ac7a",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:22.845Z"
+    },
+    {
+      "id": "plain-text-03-keyboard-copy-paste-textarea",
+      "fixtureId": "plain-text-03",
+      "mode": "keyboard-copy-paste",
+      "target": "textarea",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "76d154468a5d175346de82f47b52fe88116d53ad2509b53bb6cac8d556de1442",
+        "htmlLength": 22,
+        "htmlSha256": "a9cb00f777e882c863840f2c1719d841ec6eedea492382a125b17c14e359ac7a",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 15,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 15
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.031Z"
+    },
+    {
+      "id": "plain-text-04-async-clipboard-api",
+      "fixtureId": "plain-text-04",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 14,
+        "plainTextSha256": "d2b548ccb6fc9f9263db1b05ecb1acae2d8f9aa04a0928df25b18609d24f724e",
+        "htmlLength": 21,
+        "htmlSha256": "4216bde74c1ed35526bdf7225b5dcaf96467f36231ef6255d9a626c6605edce3",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.042Z"
+    },
+    {
+      "id": "plain-text-04-keyboard-copy-paste-contenteditable",
+      "fixtureId": "plain-text-04",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 14,
+        "plainTextSha256": "d2b548ccb6fc9f9263db1b05ecb1acae2d8f9aa04a0928df25b18609d24f724e",
+        "htmlLength": 21,
+        "htmlSha256": "4216bde74c1ed35526bdf7225b5dcaf96467f36231ef6255d9a626c6605edce3",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 14,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 14
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.229Z"
+    },
+    {
+      "id": "plain-text-05-async-clipboard-api",
+      "fixtureId": "plain-text-05",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 28,
+        "plainTextSha256": "46c949c0b79bc3c1eef1d2970222427b7a0e8d70233d4cc2429535f0f41a0e9a",
+        "htmlLength": 41,
+        "htmlSha256": "958545f54848dc2bedf75f83823c4abbed69d8f4193cbaa72fe7921851ed2a7b",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.240Z"
+    },
+    {
+      "id": "plain-text-05-keyboard-copy-paste-contenteditable",
+      "fixtureId": "plain-text-05",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 28,
+        "plainTextSha256": "46c949c0b79bc3c1eef1d2970222427b7a0e8d70233d4cc2429535f0f41a0e9a",
+        "htmlLength": 41,
+        "htmlSha256": "958545f54848dc2bedf75f83823c4abbed69d8f4193cbaa72fe7921851ed2a7b",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 28,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 28
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.453Z"
+    },
+    {
+      "id": "plain-text-06-async-clipboard-api",
+      "fixtureId": "plain-text-06",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 650,
+        "plainTextSha256": "1ffc32418d2384c74dca563b2d1a2340448414568bc03a702bac727d11ce8fe4",
+        "htmlLength": 657,
+        "htmlSha256": "4c7989b8ef6d9b90d17b2ae4042f8955ffa168816273f74ba348fe27542585ec",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.462Z"
+    },
+    {
+      "id": "plain-text-06-keyboard-copy-paste-contenteditable",
+      "fixtureId": "plain-text-06",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 650,
+        "plainTextSha256": "1ffc32418d2384c74dca563b2d1a2340448414568bc03a702bac727d11ce8fe4",
+        "htmlLength": 657,
+        "htmlSha256": "4c7989b8ef6d9b90d17b2ae4042f8955ffa168816273f74ba348fe27542585ec",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 650,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 650
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.650Z"
+    },
+    {
+      "id": "rich-text-01-async-clipboard-api",
+      "fixtureId": "rich-text-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "576f77bdfff2e48e69681fb6232a86c78e96540a8d17977d1ac04a84acb64b7e",
+        "htmlLength": 54,
+        "htmlSha256": "2d7bd68700bb01dbd7b5ab7ba0bc274240b48e4de5c4795eeaf0bc0bf6534582",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.662Z"
+    },
+    {
+      "id": "rich-text-01-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-01",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 21,
+        "plainTextSha256": "16c8f6c0e29b6cd12a7309b4c0020ac23b11c573c6dc98eb0bfca466a668782a",
+        "htmlLength": 54,
+        "htmlSha256": "2d7bd68700bb01dbd7b5ab7ba0bc274240b48e4de5c4795eeaf0bc0bf6534582",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 21,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 21
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:23.845Z"
+    },
+    {
+      "id": "rich-text-02-async-clipboard-api",
+      "fixtureId": "rich-text-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 7,
+        "plainTextSha256": "b34f17f02ecf0307437429f667421d119aaf1bf819694236efe15c538850445c",
+        "htmlLength": 59,
+        "htmlSha256": "1be38143b5d3c36fcf1e77e3d85b3134195382f12f81e3abbb98dec04033537f",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:23.858Z"
+    },
+    {
+      "id": "rich-text-02-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-02",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 45,
+        "plainTextSha256": "11634df0f213a573a434dd203c2fff4a80c8212791a1983664fe8330553099b9",
+        "htmlLength": 59,
+        "htmlSha256": "1be38143b5d3c36fcf1e77e3d85b3134195382f12f81e3abbb98dec04033537f",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 45,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 45
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:24.052Z"
+    },
+    {
+      "id": "rich-text-03-async-clipboard-api",
+      "fixtureId": "rich-text-03",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 25,
+        "plainTextSha256": "84f9f560c4c948df745bd458811d737d080003a51a3d431df7fe428674e1b58c",
+        "htmlLength": 78,
+        "htmlSha256": "ec592106b7c161c438cf7f57217d476a129dfa7446fee93b62035e6b96a443bb",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.068Z"
+    },
+    {
+      "id": "rich-text-03-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-03",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 25,
+        "plainTextSha256": "84f9f560c4c948df745bd458811d737d080003a51a3d431df7fe428674e1b58c",
+        "htmlLength": 78,
+        "htmlSha256": "ec592106b7c161c438cf7f57217d476a129dfa7446fee93b62035e6b96a443bb",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 25,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 25
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.255Z"
+    },
+    {
+      "id": "rich-text-04-async-clipboard-api",
+      "fixtureId": "rich-text-04",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 14,
+        "plainTextSha256": "a0f0be18ef6d5fc56889b0223926e7d9d08b9414117d02a04f963d736dce7dbb",
+        "htmlLength": 95,
+        "htmlSha256": "8230ab0c6ebdca3581a2722264ca5a610b7368e5b097749d77e82948174e4f62",
+        "imagePresent": false,
+        "linkCount": 2,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.265Z"
+    },
+    {
+      "id": "rich-text-04-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-04",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 8,
+        "plainTextSha256": "1b0c71cbd176152d8df64c1313ce54e77fbb19b346a9e36464eb1484c96a57a6",
+        "htmlLength": 95,
+        "htmlSha256": "8230ab0c6ebdca3581a2722264ca5a610b7368e5b097749d77e82948174e4f62",
+        "imagePresent": false,
+        "linkCount": 2,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 8,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 8
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:24.435Z"
+    },
+    {
+      "id": "rich-text-05-async-clipboard-api",
+      "fixtureId": "rich-text-05",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "25baa4d054b368107526b3bab373dfcc1e12a6f14c9aae894b0ed17e7a3ccac4",
+        "htmlLength": 68,
+        "htmlSha256": "6a411cefe8e46e113fadf992fde8dd27f4c503c09c44eb645648823da0412003",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.445Z"
+    },
+    {
+      "id": "rich-text-05-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-05",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 35,
+        "plainTextSha256": "34639a587da931b2f576efb68a151cfcf5b4a612441388308cd62d051ebf8062",
+        "htmlLength": 68,
+        "htmlSha256": "6a411cefe8e46e113fadf992fde8dd27f4c503c09c44eb645648823da0412003",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 35,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 35
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:24.622Z"
+    },
+    {
+      "id": "rich-text-06-async-clipboard-api",
+      "fixtureId": "rich-text-06",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 5,
+        "plainTextSha256": "eb4cdebd82bf11944af040d30f8aa688fbf4c836f46dd8c4154adf40dc286ac6",
+        "htmlLength": 47,
+        "htmlSha256": "cf0c5a882324cdf94c8a84130fcfb24337641f0cedece8c387a3a5a825dbdbd9",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.633Z"
+    },
+    {
+      "id": "rich-text-06-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-06",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 26,
+        "plainTextSha256": "22eb33e8db08080c86e62c40c2b0320ccaf19b14de47c038ee49052f54718a63",
+        "htmlLength": 47,
+        "htmlSha256": "cf0c5a882324cdf94c8a84130fcfb24337641f0cedece8c387a3a5a825dbdbd9",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 26,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 26
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:24.804Z"
+    },
+    {
+      "id": "rich-text-07-async-clipboard-api",
+      "fixtureId": "rich-text-07",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 11,
+        "plainTextSha256": "e767deee633e354511c1ec7863fe569bd960fcaf106459f37cc6d09bea7186da",
+        "htmlLength": 49,
+        "htmlSha256": "e71260551506c2e421610136a31fff88d2fe9597512a5c9efbb3fa04c14514dc",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.814Z"
+    },
+    {
+      "id": "rich-text-07-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-07",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 29,
+        "plainTextSha256": "0c5ef1ba008f34b980323822e8a55aada579b18f2c105673d72dbb956abaaa34",
+        "htmlLength": 49,
+        "htmlSha256": "e71260551506c2e421610136a31fff88d2fe9597512a5c9efbb3fa04c14514dc",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 29,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 29
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:24.991Z"
+    },
+    {
+      "id": "rich-text-08-async-clipboard-api",
+      "fixtureId": "rich-text-08",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "e0526cf91ca4c2ba9042beac4a05fcc053118f0e9313c1055cb1c5062849eea4",
+        "htmlLength": 41,
+        "htmlSha256": "4f9c936408b70b131be5a92dd407b9e4331530363027dd7de43f835313bcedbf",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:24.999Z"
+    },
+    {
+      "id": "rich-text-08-keyboard-copy-paste-contenteditable",
+      "fixtureId": "rich-text-08",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 17,
+        "plainTextSha256": "e54a7347f6227816b77dda9eec1a29bc00af0a623f1fb61752657f4e7760b696",
+        "htmlLength": 41,
+        "htmlSha256": "4f9c936408b70b131be5a92dd407b9e4331530363027dd7de43f835313bcedbf",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 17,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 17
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.178Z"
+    },
+    {
+      "id": "table-list-01-async-clipboard-api",
+      "fixtureId": "table-list-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 12,
+        "plainTextSha256": "e904f8508c1e945b4ad9ca3893fb51b40cd1bf32eabb9d1fc51f1baf51c9f097",
+        "htmlLength": 114,
+        "htmlSha256": "60088b56db1e8b8ce1ca538949b1afbe73c37804741126f10d0799c6b9e18e26",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:25.188Z"
+    },
+    {
+      "id": "table-list-01-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-01",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 18,
+        "plainTextSha256": "ba3129ed5fa1141502a64390c022508a519d38cb3720d3d767ae4b89a9305e57",
+        "htmlLength": 114,
+        "htmlSha256": "60088b56db1e8b8ce1ca538949b1afbe73c37804741126f10d0799c6b9e18e26",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 18,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 18
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.368Z"
+    },
+    {
+      "id": "table-list-02-async-clipboard-api",
+      "fixtureId": "table-list-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 13,
+        "plainTextSha256": "4c3bb51d8ec226c2bc70e59412e66b4fb1e4493446c8d256511e27813fe812cf",
+        "htmlLength": 91,
+        "htmlSha256": "3ef244d0ade03838fb1eeb8094e318cbc55a13d7bbf955316bf470bf6cfc6907",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.376Z"
+    },
+    {
+      "id": "table-list-02-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-02",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 10,
+        "plainTextSha256": "045fc786a530c64a0157c837cf0d4427b10ca1f7bada9cf635f94a55b4db6ef6",
+        "htmlLength": 91,
+        "htmlSha256": "3ef244d0ade03838fb1eeb8094e318cbc55a13d7bbf955316bf470bf6cfc6907",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 10,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 10
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.559Z"
+    },
+    {
+      "id": "table-list-03-async-clipboard-api",
+      "fixtureId": "table-list-03",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 4,
+        "plainTextSha256": "6f202f54a7b2d8fe42aa804eabe48ef900cdf73a74c570a47fd1b1a4920a051d",
+        "htmlLength": 52,
+        "htmlSha256": "20dfb60c9318eab08be68465c9d95fd078fe8ea5cb19eb8787b44ae6494749df",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:25.569Z"
+    },
+    {
+      "id": "table-list-03-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-03",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 30,
+        "plainTextSha256": "65d30d78ca68ec10e823c55e29f1d9f3f72425ed72df2ea99732db3490fd8f4d",
+        "htmlLength": 52,
+        "htmlSha256": "20dfb60c9318eab08be68465c9d95fd078fe8ea5cb19eb8787b44ae6494749df",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 30,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 30
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.746Z"
+    },
+    {
+      "id": "table-list-04-async-clipboard-api",
+      "fixtureId": "table-list-04",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 12,
+        "plainTextSha256": "2ed397442433988af73ea29245c9274d916e905f232f72fda5fbe51227374886",
+        "htmlLength": 31,
+        "htmlSha256": "f1ed8562b1c7cde84b925b2a58767d0c717d2f04c30d7d2cacab7ef105cf6ec1",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:25.754Z"
+    },
+    {
+      "id": "table-list-04-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-04",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 13,
+        "plainTextSha256": "3dc6189f7cd36542a682e3d1105918b16434f2da6a8bb11cf3668806c50b6773",
+        "htmlLength": 31,
+        "htmlSha256": "f1ed8562b1c7cde84b925b2a58767d0c717d2f04c30d7d2cacab7ef105cf6ec1",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 13,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 13
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.936Z"
+    },
+    {
+      "id": "table-list-05-async-clipboard-api",
+      "fixtureId": "table-list-05",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 14,
+        "plainTextSha256": "1dbc0214bf82bfa2c900e6f6195bc82d9a4eb4739b0a05284af5f232ec3fd4ab",
+        "htmlLength": 80,
+        "htmlSha256": "2d540bd4c85d26c6fbaef13c5a5bfc0ba9715cecdd1e9a90386df44af5e4e100",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:25.945Z"
+    },
+    {
+      "id": "table-list-05-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-05",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 12,
+        "plainTextSha256": "7146642fedad2a2e898d8ff8e8ac4718b6e3a1cd96cf74d021bdd417b952faad",
+        "htmlLength": 80,
+        "htmlSha256": "2d540bd4c85d26c6fbaef13c5a5bfc0ba9715cecdd1e9a90386df44af5e4e100",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 1,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 12,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 12
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.127Z"
+    },
+    {
+      "id": "table-list-06-async-clipboard-api",
+      "fixtureId": "table-list-06",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 10,
+        "plainTextSha256": "e5af8230c368951b390378254f0503fa24d7aa8b0224629b5cc1197a70799a52",
+        "htmlLength": 222,
+        "htmlSha256": "919c232eb04260e385e9facf1e03108acc7280ab45389ea5a44ab3baacdbd152",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.137Z"
+    },
+    {
+      "id": "table-list-06-keyboard-copy-paste-contenteditable",
+      "fixtureId": "table-list-06",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 38,
+        "plainTextSha256": "8921ca7c55e6223bc4d8b94d41d76095a358ecd6b995004d4f736d9364a6ffe0",
+        "htmlLength": 222,
+        "htmlSha256": "919c232eb04260e385e9facf1e03108acc7280ab45389ea5a44ab3baacdbd152",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 38,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 38
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.318Z"
+    },
+    {
+      "id": "image-01-async-clipboard-api",
+      "fixtureId": "image-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "image/png",
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "9ab286f81c39311f21dbb5fa673c3581b79670d5c4e29efb0d092a72d00245eb",
+        "htmlLength": 174,
+        "htmlSha256": "ba22a0cebfb51581154a0445c4de91b4b22d6c0c59033f928098d1d864e0c837",
+        "imagePresent": true,
+        "imageSha256": "17cf8e69ab9951c974a280b7b3e1f47003ea51a007842454a9a75cc7a231edb4",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image bytes changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.326Z"
+    },
+    {
+      "id": "image-01-keyboard-copy-paste-contenteditable",
+      "fixtureId": "image-01",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 34,
+        "plainTextSha256": "7537c8dba4d3bc79b2f11ea6f900ba6ae8044a47df882880af9cfb1b61be375f",
+        "htmlLength": 174,
+        "htmlSha256": "ba22a0cebfb51581154a0445c4de91b4b22d6c0c59033f928098d1d864e0c837",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 34,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 34
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image was not present after the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.502Z"
+    },
+    {
+      "id": "image-02-async-clipboard-api",
+      "fixtureId": "image-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "image/png",
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "f6c5391cc4ec2d9bc76bada7a77182077b0ae1e91c204c73ac6f6ca45383dc5a",
+        "htmlLength": 174,
+        "htmlSha256": "bd8d5b9d5241ed7737894c2fc3ce6deb6ec62076a6a5559d02582ff68984b557",
+        "imagePresent": true,
+        "imageSha256": "17cf8e69ab9951c974a280b7b3e1f47003ea51a007842454a9a75cc7a231edb4",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image bytes changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.511Z"
+    },
+    {
+      "id": "image-02-keyboard-copy-paste-contenteditable",
+      "fixtureId": "image-02",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 34,
+        "plainTextSha256": "5d2ee45feba7fe810cb53acaced0585736e03b0aeddc610399f4711a8f200a1b",
+        "htmlLength": 174,
+        "htmlSha256": "bd8d5b9d5241ed7737894c2fc3ce6deb6ec62076a6a5559d02582ff68984b557",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 34,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 34
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image was not present after the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.697Z"
+    },
+    {
+      "id": "image-03-async-clipboard-api",
+      "fixtureId": "image-03",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "image/png",
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "94d498e145b61b6c75a6b0c78efa548ce82df7fdabfc360b62a002c1629d707a",
+        "htmlLength": 174,
+        "htmlSha256": "2715976a151ddf47489ec3ba77dc1c7c2996fdd4b6f2b54fea5faa15185c1a6a",
+        "imagePresent": true,
+        "imageSha256": "17cf8e69ab9951c974a280b7b3e1f47003ea51a007842454a9a75cc7a231edb4",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image bytes changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.707Z"
+    },
+    {
+      "id": "image-03-keyboard-copy-paste-contenteditable",
+      "fixtureId": "image-03",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 34,
+        "plainTextSha256": "64358fa6a12e9a324e3ff8c0c040062ec045ee502c0c063b245af817784f7d89",
+        "htmlLength": 174,
+        "htmlSha256": "2715976a151ddf47489ec3ba77dc1c7c2996fdd4b6f2b54fea5faa15185c1a6a",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 34,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 34
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image was not present after the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.905Z"
+    },
+    {
+      "id": "image-04-async-clipboard-api",
+      "fixtureId": "image-04",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "image/png",
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 15,
+        "plainTextSha256": "679663408be807e1ddd4cdf771ac4c099aa224dda52dea606b3d520274781c0a",
+        "htmlLength": 174,
+        "htmlSha256": "be9896c140842643fadfbed541f469fb975efe2a5f72d0e6723f67ab33e603fd",
+        "imagePresent": true,
+        "imageSha256": "17cf8e69ab9951c974a280b7b3e1f47003ea51a007842454a9a75cc7a231edb4",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image bytes changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:26.915Z"
+    },
+    {
+      "id": "image-04-keyboard-copy-paste-contenteditable",
+      "fixtureId": "image-04",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 34,
+        "plainTextSha256": "36261001c77b2b0c30ae5533cd4b0938a68c13f1c8bae36f161385512bbaaac7",
+        "htmlLength": 174,
+        "htmlSha256": "be9896c140842643fadfbed541f469fb975efe2a5f72d0e6723f67ab33e603fd",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 34,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 34
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL006",
+          "severity": "error",
+          "message": "The image was not present after the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.101Z"
+    },
+    {
+      "id": "mixed-01-async-clipboard-api",
+      "fixtureId": "mixed-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 13,
+        "plainTextSha256": "745a183917e19fdf02bc3a60573479755de2354cef8ea2e0e61696c160e3b1e2",
+        "htmlLength": 218,
+        "htmlSha256": "40890b48337cecf25e2186a3aa18d4cf80b494b05ef0ae29296992724035c10e",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:27.113Z"
+    },
+    {
+      "id": "mixed-01-keyboard-copy-paste-contenteditable",
+      "fixtureId": "mixed-01",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 19,
+        "plainTextSha256": "f0b7a715a2d1990fd2192a6d71efa8c210e2f11c6d8303d891ae3bc4d2639521",
+        "htmlLength": 218,
+        "htmlSha256": "40890b48337cecf25e2186a3aa18d4cf80b494b05ef0ae29296992724035c10e",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 19,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 19
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.301Z"
+    },
+    {
+      "id": "mixed-02-async-clipboard-api",
+      "fixtureId": "mixed-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 10,
+        "plainTextSha256": "d9d2fc3c0d8a20bb113e7464ec7851b70a6b03a5a8e8d4c11a373b0d49d10cbb",
+        "htmlLength": 102,
+        "htmlSha256": "aa8a1ac424fec1152c0ff3b0a18aae862e53dd692a79d236f90e4d1cd7523fc1",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.313Z"
+    },
+    {
+      "id": "mixed-02-keyboard-copy-paste-contenteditable",
+      "fixtureId": "mixed-02",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 10,
+        "plainTextSha256": "d9d2fc3c0d8a20bb113e7464ec7851b70a6b03a5a8e8d4c11a373b0d49d10cbb",
+        "htmlLength": 102,
+        "htmlSha256": "aa8a1ac424fec1152c0ff3b0a18aae862e53dd692a79d236f90e4d1cd7523fc1",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 1,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 10,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 10
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.502Z"
+    },
+    {
+      "id": "mixed-03-async-clipboard-api",
+      "fixtureId": "mixed-03",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 28,
+        "plainTextSha256": "a01d9511f22b43f57e28af6905a5574de7eaba494ea708b4f609589f56ad63c4",
+        "htmlLength": 43,
+        "htmlSha256": "7c9c33b9b61dbaf7ac3c7c732bf080a98117ab27e801fd9b8d8dff961aed5774",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:27.514Z"
+    },
+    {
+      "id": "mixed-03-keyboard-copy-paste-contenteditable",
+      "fixtureId": "mixed-03",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 29,
+        "plainTextSha256": "9a1b7c3a9c6d193e9a1af60056d005cef6df7bc837235d1a7c325ee3690c9d30",
+        "htmlLength": 43,
+        "htmlSha256": "7c9c33b9b61dbaf7ac3c7c732bf080a98117ab27e801fd9b8d8dff961aed5774",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 29,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 29
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.697Z"
+    },
+    {
+      "id": "mixed-04-async-clipboard-api",
+      "fixtureId": "mixed-04",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "permission-blocked",
+      "differences": [
+        {
+          "code": "CL009",
+          "severity": "warning",
+          "message": "Clipboard access requires a permitted user activation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.706Z"
+    },
+    {
+      "id": "mixed-04-keyboard-copy-paste-contenteditable",
+      "fixtureId": "mixed-04",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "content-loss",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 14,
+        "plainTextSha256": "0d6aa84add17b85ab94e40064807989f5b75ee2126e1e1375f8b2a95a3c77070",
+        "htmlLength": 68,
+        "htmlSha256": "468bc53a9276ebb2c10f6f4a6c7663ff014db0cabb0a1af824e21010220f7494",
+        "imagePresent": false,
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 14,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 14
+      },
+      "differences": [
+        {
+          "code": "CL002",
+          "severity": "error",
+          "message": "Plain text changed during the clipboard operation."
+        },
+        {
+          "code": "CL001",
+          "severity": "warning",
+          "message": "The URI list representation was not preserved."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.904Z"
+    },
+    {
+      "id": "security-01-async-clipboard-api",
+      "fixtureId": "security-01",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 39,
+        "plainTextSha256": "ed08ee61d293421a7b058e4498b1632c2ee4f4bd5c6bd7a6067c2f3697ac03ba",
+        "htmlLength": 16,
+        "htmlSha256": "81c57820ab00d92c90d787943c09360e5e5ba7531356d438b03c351cd7fcf7fc",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:27.918Z"
+    },
+    {
+      "id": "security-01-keyboard-copy-paste-contenteditable",
+      "fixtureId": "security-01",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 39,
+        "plainTextSha256": "ed08ee61d293421a7b058e4498b1632c2ee4f4bd5c6bd7a6067c2f3697ac03ba",
+        "htmlLength": 58,
+        "htmlSha256": "b23786a3102fad2f636d35646d598b4ff6800cc3cd9a584b8c5c1df6e7d1df03",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 39,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 39
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:28.117Z"
+    },
+    {
+      "id": "security-02-async-clipboard-api",
+      "fixtureId": "security-02",
+      "mode": "async-clipboard-api",
+      "target": "clipboard-api",
+      "status": "passed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 9,
+        "plainTextSha256": "4cd5d3b138b640784df68a1c7a8c8d93acfd82a02a347b0a75810eef91752f05",
+        "htmlLength": 49,
+        "htmlSha256": "9d7de27416dda4ba9ff0856d3a1ea6e2a7a7e0f0f21198a1d9de6943e111c146",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "differences": [],
+      "createdAt": "2026-08-30T17:30:28.131Z"
+    },
+    {
+      "id": "security-02-keyboard-copy-paste-contenteditable",
+      "fixtureId": "security-02",
+      "mode": "keyboard-copy-paste",
+      "target": "contenteditable",
+      "status": "format-changed",
+      "observation": {
+        "availableTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "plainTextLength": 9,
+        "plainTextSha256": "4cd5d3b138b640784df68a1c7a8c8d93acfd82a02a347b0a75810eef91752f05",
+        "htmlLength": 29,
+        "htmlSha256": "3c012d947baa9ecaa044d2058d3d56a3881ffc9487691bae5a42fa7dde79635a",
+        "imagePresent": false,
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0,
+        "activationRequired": true
+      },
+      "diagnostics": {
+        "selectionLength": 9,
+        "copyEventFired": true,
+        "copyEventTypes": [],
+        "pasteEventTypes": [
+          "text/html",
+          "text/plain"
+        ],
+        "pasteEventTextLength": 9
+      },
+      "differences": [
+        {
+          "code": "CL003",
+          "severity": "error",
+          "message": "HTML structure or formatting changed during the clipboard operation."
+        }
+      ],
+      "createdAt": "2026-08-30T17:30:28.321Z"
+    }
+  ]
+}

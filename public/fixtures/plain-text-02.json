@@ -1,0 +1,16 @@
+{
+  "id": "plain-text-02",
+  "category": "plain-text",
+  "title": "plain text fixture 02",
+  "description": "Synthetic plain-text clipboard case.",
+  "plainText": "中文剪贴板内容：测试文字。",
+  "html": "<p>中文剪贴板内容：测试文字。</p>",
+  "keyboardTarget": "textarea",
+  "expected": {
+    "plainTextSha256": "15a5f0ffac5682caa903642a25faf999bd881e1206786849d79e92fb5475e47c",
+    "htmlSha256": "68ef47d692387f24d93628c00844e3db90d29f993c8e281cb0af3f642a57d3ba",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

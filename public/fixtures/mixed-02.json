@@ -1,0 +1,15 @@
+{
+  "id": "mixed-02",
+  "category": "mixed",
+  "title": "mixed fixture 02",
+  "description": "Synthetic mixed clipboard case.",
+  "plainText": "Table link",
+  "html": "<table><tr><td><a href=\"https://example.invalid/table\">Table link</a></td></tr></table>",
+  "expected": {
+    "plainTextSha256": "d9d2fc3c0d8a20bb113e7464ec7851b70a6b03a5a8e8d4c11a373b0d49d10cbb",
+    "htmlSha256": "0ff16514b702df25be365580a71b49d2fb72b0494c1293126f2df322a022cb81",
+    "linkCount": 1,
+    "tableCount": 1,
+    "listCount": 0
+  }
+}

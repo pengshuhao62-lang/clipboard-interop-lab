@@ -1,0 +1,17 @@
+{
+  "id": "mixed-04",
+  "category": "mixed",
+  "title": "mixed fixture 04",
+  "description": "Synthetic mixed clipboard case.",
+  "plainText": "Open resource",
+  "html": "<p>Open <a href=\"https://example.invalid/resource\">resource</a>.</p>",
+  "uriList": "https://example.invalid/resource\r\n",
+  "expected": {
+    "plainTextSha256": "a91b18cba496ed3017a42d20db1ff9c9536868637d262849c9bc7deb0f016e4a",
+    "htmlSha256": "468bc53a9276ebb2c10f6f4a6c7663ff014db0cabb0a1af824e21010220f7494",
+    "uriListSha256": "8acfed020484693df87ab8966b28e70aebc23b20ce7646d2456c798d03f9a278",
+    "linkCount": 1,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

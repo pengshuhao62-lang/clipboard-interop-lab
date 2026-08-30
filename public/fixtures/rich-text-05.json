@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-05",
+  "category": "rich-text",
+  "title": "rich text fixture 05",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Nested emphasis",
+  "html": "<p><strong><em>Nested emphasis</em></strong> remains structured.</p>",
+  "expected": {
+    "plainTextSha256": "25baa4d054b368107526b3bab373dfcc1e12a6f14c9aae894b0ed17e7a3ccac4",
+    "htmlSha256": "6a411cefe8e46e113fadf992fde8dd27f4c503c09c44eb645648823da0412003",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "plain-text-05",
+  "category": "plain-text",
+  "title": "plain text fixture 05",
+  "description": "Synthetic plain-text clipboard case.",
+  "plainText": "Line one\nLine two\nLine three",
+  "html": "<p>Line one<br>Line two<br>Line three</p>",
+  "keyboardTarget": "contenteditable",
+  "expected": {
+    "plainTextSha256": "46c949c0b79bc3c1eef1d2970222427b7a0e8d70233d4cc2429535f0f41a0e9a",
+    "htmlSha256": "958545f54848dc2bedf75f83823c4abbed69d8f4193cbaa72fe7921851ed2a7b",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

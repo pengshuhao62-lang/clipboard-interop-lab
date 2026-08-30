@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-06",
+  "category": "rich-text",
+  "title": "rich text fixture 06",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Quote",
+  "html": "<blockquote>Fictional quoted text.</blockquote>",
+  "expected": {
+    "plainTextSha256": "eb4cdebd82bf11944af040d30f8aa688fbf4c836f46dd8c4154adf40dc286ac6",
+    "htmlSha256": "cf0c5a882324cdf94c8a84130fcfb24337641f0cedece8c387a3a5a825dbdbd9",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

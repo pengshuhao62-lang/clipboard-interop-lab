@@ -1,0 +1,15 @@
+{
+  "id": "table-list-02",
+  "category": "table-list",
+  "title": "table list fixture 02",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "Chinese table",
+  "html": "<table><tr><th>名称</th><th>数量</th></tr><tr><td>示例</td><td>二</td></tr></table>",
+  "expected": {
+    "plainTextSha256": "4c3bb51d8ec226c2bc70e59412e66b4fb1e4493446c8d256511e27813fe812cf",
+    "htmlSha256": "6d9b8628d4865eb4bb7ba9a25b2eb5e3615140c2b30e9367a6d15312823ca424",
+    "linkCount": 0,
+    "tableCount": 1,
+    "listCount": 0
+  }
+}

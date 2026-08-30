@@ -1,0 +1,15 @@
+{
+  "id": "mixed-03",
+  "category": "mixed",
+  "title": "mixed fixture 03",
+  "description": "Synthetic mixed clipboard case.",
+  "plainText": "混合内容 English 中文 日本語 Emoji 🧪",
+  "html": "<h3>混合内容</h3><p>English 中文 日本語 Emoji 🧪</p>",
+  "expected": {
+    "plainTextSha256": "a01d9511f22b43f57e28af6905a5574de7eaba494ea708b4f609589f56ad63c4",
+    "htmlSha256": "7c9c33b9b61dbaf7ac3c7c732bf080a98117ab27e801fd9b8d8dff961aed5774",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

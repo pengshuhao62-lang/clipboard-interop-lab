@@ -1,0 +1,473 @@
+{
+  "schemaVersion": "0.1",
+  "fixtures": [
+    {
+      "id": "plain-text-01",
+      "category": "plain-text",
+      "title": "plain text fixture 01",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "Plain ASCII clipboard text.",
+      "html": "<p>Plain ASCII clipboard text.</p>",
+      "keyboardTarget": "textarea",
+      "expected": {
+        "plainTextSha256": "e71fa0a4dee43ac234aac1958bbedfc8785d4c0bc3bc2d7442f7e44d2e5f8e41",
+        "htmlSha256": "bcfbbb38b0f66b757fae890e0acf6250d830f7df0b564e74c2c1572f269809e4",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "plain-text-02",
+      "category": "plain-text",
+      "title": "plain text fixture 02",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "中文剪贴板内容：测试文字。",
+      "html": "<p>中文剪贴板内容：测试文字。</p>",
+      "keyboardTarget": "textarea",
+      "expected": {
+        "plainTextSha256": "15a5f0ffac5682caa903642a25faf999bd881e1206786849d79e92fb5475e47c",
+        "htmlSha256": "68ef47d692387f24d93628c00844e3db90d29f993c8e281cb0af3f642a57d3ba",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "plain-text-03",
+      "category": "plain-text",
+      "title": "plain text fixture 03",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "日本語のクリップボードテスト。",
+      "html": "<p>日本語のクリップボードテスト。</p>",
+      "keyboardTarget": "textarea",
+      "expected": {
+        "plainTextSha256": "76d154468a5d175346de82f47b52fe88116d53ad2509b53bb6cac8d556de1442",
+        "htmlSha256": "a9cb00f777e882c863840f2c1719d841ec6eedea492382a125b17c14e359ac7a",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "plain-text-04",
+      "category": "plain-text",
+      "title": "plain text fixture 04",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "Emoji: 🧪 🚀 ✅",
+      "html": "<p>Emoji: 🧪 🚀 ✅</p>",
+      "keyboardTarget": "contenteditable",
+      "expected": {
+        "plainTextSha256": "d2b548ccb6fc9f9263db1b05ecb1acae2d8f9aa04a0928df25b18609d24f724e",
+        "htmlSha256": "4216bde74c1ed35526bdf7225b5dcaf96467f36231ef6255d9a626c6605edce3",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "plain-text-05",
+      "category": "plain-text",
+      "title": "plain text fixture 05",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "Line one\nLine two\nLine three",
+      "html": "<p>Line one<br>Line two<br>Line three</p>",
+      "keyboardTarget": "contenteditable",
+      "expected": {
+        "plainTextSha256": "46c949c0b79bc3c1eef1d2970222427b7a0e8d70233d4cc2429535f0f41a0e9a",
+        "htmlSha256": "958545f54848dc2bedf75f83823c4abbed69d8f4193cbaa72fe7921851ed2a7b",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "plain-text-06",
+      "category": "plain-text",
+      "title": "plain text fixture 06",
+      "description": "Synthetic plain-text clipboard case.",
+      "plainText": "Long text repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely ",
+      "html": "<p>Long text repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely </p>",
+      "keyboardTarget": "contenteditable",
+      "expected": {
+        "plainTextSha256": "1ffc32418d2384c74dca563b2d1a2340448414568bc03a702bac727d11ce8fe4",
+        "htmlSha256": "4c7989b8ef6d9b90d17b2ae4042f8955ffa168816273f74ba348fe27542585ec",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-01",
+      "category": "rich-text",
+      "title": "rich text fixture 01",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Bold and italic",
+      "html": "<p><strong>Bold</strong> and <em>italic</em> text.</p>",
+      "expected": {
+        "plainTextSha256": "576f77bdfff2e48e69681fb6232a86c78e96540a8d17977d1ac04a84acb64b7e",
+        "htmlSha256": "2d7bd68700bb01dbd7b5ab7ba0bc274240b48e4de5c4795eeaf0bc0bf6534582",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-02",
+      "category": "rich-text",
+      "title": "rich text fixture 02",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Heading",
+      "html": "<h2>Fixture heading</h2><p>Paragraph below the heading.</p>",
+      "expected": {
+        "plainTextSha256": "b34f17f02ecf0307437429f667421d119aaf1bf819694236efe15c538850445c",
+        "htmlSha256": "1be38143b5d3c36fcf1e77e3d85b3134195382f12f81e3abbb98dec04033537f",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-03",
+      "category": "rich-text",
+      "title": "rich text fixture 03",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Visit the fictional link.",
+      "html": "<p>Visit <a href=\"https://example.invalid/fixture\">the fictional link</a>.</p>",
+      "expected": {
+        "plainTextSha256": "84f9f560c4c948df745bd458811d737d080003a51a3d431df7fe428674e1b58c",
+        "htmlSha256": "ec592106b7c161c438cf7f57217d476a129dfa7446fee93b62035e6b96a443bb",
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-04",
+      "category": "rich-text",
+      "title": "rich text fixture 04",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Multiple links",
+      "html": "<p><a href=\"https://example.invalid/a\">A</a> and <a href=\"https://example.invalid/b\">B</a>.</p>",
+      "expected": {
+        "plainTextSha256": "a0f0be18ef6d5fc56889b0223926e7d9d08b9414117d02a04f963d736dce7dbb",
+        "htmlSha256": "8230ab0c6ebdca3581a2722264ca5a610b7368e5b097749d77e82948174e4f62",
+        "linkCount": 2,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-05",
+      "category": "rich-text",
+      "title": "rich text fixture 05",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Nested emphasis",
+      "html": "<p><strong><em>Nested emphasis</em></strong> remains structured.</p>",
+      "expected": {
+        "plainTextSha256": "25baa4d054b368107526b3bab373dfcc1e12a6f14c9aae894b0ed17e7a3ccac4",
+        "htmlSha256": "6a411cefe8e46e113fadf992fde8dd27f4c503c09c44eb645648823da0412003",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-06",
+      "category": "rich-text",
+      "title": "rich text fixture 06",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Quote",
+      "html": "<blockquote>Fictional quoted text.</blockquote>",
+      "expected": {
+        "plainTextSha256": "eb4cdebd82bf11944af040d30f8aa688fbf4c836f46dd8c4154adf40dc286ac6",
+        "htmlSha256": "cf0c5a882324cdf94c8a84130fcfb24337641f0cedece8c387a3a5a825dbdbd9",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-07",
+      "category": "rich-text",
+      "title": "rich text fixture 07",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Inline code",
+      "html": "<p>Use <code>fixture()</code> in the example.</p>",
+      "expected": {
+        "plainTextSha256": "e767deee633e354511c1ec7863fe569bd960fcaf106459f37cc6d09bea7186da",
+        "htmlSha256": "e71260551506c2e421610136a31fff88d2fe9597512a5c9efbb3fa04c14514dc",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "rich-text-08",
+      "category": "rich-text",
+      "title": "rich text fixture 08",
+      "description": "Synthetic rich-text clipboard case.",
+      "plainText": "Mixed languages",
+      "html": "<p><strong>English</strong> 中文 日本語 🧪</p>",
+      "expected": {
+        "plainTextSha256": "e0526cf91ca4c2ba9042beac4a05fcc053118f0e9313c1055cb1c5062849eea4",
+        "htmlSha256": "4f9c936408b70b131be5a92dd407b9e4331530363027dd7de43f835313bcedbf",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "table-list-01",
+      "category": "table-list",
+      "title": "table list fixture 01",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "Simple table",
+      "html": "<table><thead><tr><th>Name</th><th>Value</th></tr></thead><tbody><tr><td>Alpha</td><td>1</td></tr></tbody></table>",
+      "expected": {
+        "plainTextSha256": "e904f8508c1e945b4ad9ca3893fb51b40cd1bf32eabb9d1fc51f1baf51c9f097",
+        "htmlSha256": "60088b56db1e8b8ce1ca538949b1afbe73c37804741126f10d0799c6b9e18e26",
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "table-list-02",
+      "category": "table-list",
+      "title": "table list fixture 02",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "Chinese table",
+      "html": "<table><tr><th>名称</th><th>数量</th></tr><tr><td>示例</td><td>二</td></tr></table>",
+      "expected": {
+        "plainTextSha256": "4c3bb51d8ec226c2bc70e59412e66b4fb1e4493446c8d256511e27813fe812cf",
+        "htmlSha256": "6d9b8628d4865eb4bb7ba9a25b2eb5e3615140c2b30e9367a6d15312823ca424",
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "table-list-03",
+      "category": "table-list",
+      "title": "table list fixture 03",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "List",
+      "html": "<ul><li>First</li><li>Second</li><li>Third</li></ul>",
+      "expected": {
+        "plainTextSha256": "6f202f54a7b2d8fe42aa804eabe48ef900cdf73a74c570a47fd1b1a4920a051d",
+        "htmlSha256": "20dfb60c9318eab08be68465c9d95fd078fe8ea5cb19eb8787b44ae6494749df",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1
+      }
+    },
+    {
+      "id": "table-list-04",
+      "category": "table-list",
+      "title": "table list fixture 04",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "Ordered list",
+      "html": "<ol><li>一步</li><li>二步</li></ol>",
+      "expected": {
+        "plainTextSha256": "2ed397442433988af73ea29245c9274d916e905f232f72fda5fbe51227374886",
+        "htmlSha256": "f1ed8562b1c7cde84b925b2a58767d0c717d2f04c30d7d2cacab7ef105cf6ec1",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 1
+      }
+    },
+    {
+      "id": "table-list-05",
+      "category": "table-list",
+      "title": "table list fixture 05",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "Table and list",
+      "html": "<table><tr><td>A</td><td>B</td></tr></table><ul><li>One</li></ul>",
+      "expected": {
+        "plainTextSha256": "1dbc0214bf82bfa2c900e6f6195bc82d9a4eb4739b0a05284af5f232ec3fd4ab",
+        "htmlSha256": "34b1aa3594be96541815293e0f24c24be072244d60cea542d1241360d683b81c",
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 1
+      }
+    },
+    {
+      "id": "table-list-06",
+      "category": "table-list",
+      "title": "table list fixture 06",
+      "description": "Synthetic table-list clipboard case.",
+      "plainText": "Long table",
+      "html": "<table><tr><th>Column</th></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr></table>",
+      "expected": {
+        "plainTextSha256": "e5af8230c368951b390378254f0503fa24d7aa8b0224629b5cc1197a70799a52",
+        "htmlSha256": "b064d01a8fdf06f2d303ecd1080079f938a0d72df3615d28054f8ce18c8896c4",
+        "linkCount": 0,
+        "tableCount": 1,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "image-01",
+      "category": "image",
+      "title": "image fixture 01",
+      "description": "Synthetic image clipboard case.",
+      "plainText": "Image fixture 1",
+      "html": "<p>Image fixture 1: <img alt=\"Synthetic pixel 1\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+      "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=",
+      "expected": {
+        "plainTextSha256": "9ab286f81c39311f21dbb5fa673c3581b79670d5c4e29efb0d092a72d00245eb",
+        "htmlSha256": "ba22a0cebfb51581154a0445c4de91b4b22d6c0c59033f928098d1d864e0c837",
+        "imageSha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "image-02",
+      "category": "image",
+      "title": "image fixture 02",
+      "description": "Synthetic image clipboard case.",
+      "plainText": "Image fixture 2",
+      "html": "<p>Image fixture 2: <img alt=\"Synthetic pixel 2\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+      "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=",
+      "expected": {
+        "plainTextSha256": "f6c5391cc4ec2d9bc76bada7a77182077b0ae1e91c204c73ac6f6ca45383dc5a",
+        "htmlSha256": "bd8d5b9d5241ed7737894c2fc3ce6deb6ec62076a6a5559d02582ff68984b557",
+        "imageSha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "image-03",
+      "category": "image",
+      "title": "image fixture 03",
+      "description": "Synthetic image clipboard case.",
+      "plainText": "Image fixture 3",
+      "html": "<p>Image fixture 3: <img alt=\"Synthetic pixel 3\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+      "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=",
+      "expected": {
+        "plainTextSha256": "94d498e145b61b6c75a6b0c78efa548ce82df7fdabfc360b62a002c1629d707a",
+        "htmlSha256": "2715976a151ddf47489ec3ba77dc1c7c2996fdd4b6f2b54fea5faa15185c1a6a",
+        "imageSha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "image-04",
+      "category": "image",
+      "title": "image fixture 04",
+      "description": "Synthetic image clipboard case.",
+      "plainText": "Image fixture 4",
+      "html": "<p>Image fixture 4: <img alt=\"Synthetic pixel 4\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+      "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=",
+      "expected": {
+        "plainTextSha256": "679663408be807e1ddd4cdf771ac4c099aa224dda52dea606b3d520274781c0a",
+        "htmlSha256": "be9896c140842643fadfbed541f469fb975efe2a5f72d0e6723f67ab33e603fd",
+        "imageSha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "mixed-01",
+      "category": "mixed",
+      "title": "mixed fixture 01",
+      "description": "Synthetic mixed clipboard case.",
+      "plainText": "Mixed content",
+      "html": "<p><strong>Mixed</strong> <a href=\"https://example.invalid/mixed\">content</a> <img alt=\"pixel\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=\"></p>",
+      "expected": {
+        "plainTextSha256": "745a183917e19fdf02bc3a60573479755de2354cef8ea2e0e61696c160e3b1e2",
+        "htmlSha256": "40890b48337cecf25e2186a3aa18d4cf80b494b05ef0ae29296992724035c10e",
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "mixed-02",
+      "category": "mixed",
+      "title": "mixed fixture 02",
+      "description": "Synthetic mixed clipboard case.",
+      "plainText": "Table link",
+      "html": "<table><tr><td><a href=\"https://example.invalid/table\">Table link</a></td></tr></table>",
+      "expected": {
+        "plainTextSha256": "d9d2fc3c0d8a20bb113e7464ec7851b70a6b03a5a8e8d4c11a373b0d49d10cbb",
+        "htmlSha256": "0ff16514b702df25be365580a71b49d2fb72b0494c1293126f2df322a022cb81",
+        "linkCount": 1,
+        "tableCount": 1,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "mixed-03",
+      "category": "mixed",
+      "title": "mixed fixture 03",
+      "description": "Synthetic mixed clipboard case.",
+      "plainText": "混合内容 English 中文 日本語 Emoji 🧪",
+      "html": "<h3>混合内容</h3><p>English 中文 日本語 Emoji 🧪</p>",
+      "expected": {
+        "plainTextSha256": "a01d9511f22b43f57e28af6905a5574de7eaba494ea708b4f609589f56ad63c4",
+        "htmlSha256": "7c9c33b9b61dbaf7ac3c7c732bf080a98117ab27e801fd9b8d8dff961aed5774",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "mixed-04",
+      "category": "mixed",
+      "title": "mixed fixture 04",
+      "description": "Synthetic mixed clipboard case.",
+      "plainText": "Open resource",
+      "html": "<p>Open <a href=\"https://example.invalid/resource\">resource</a>.</p>",
+      "uriList": "https://example.invalid/resource\r\n",
+      "expected": {
+        "plainTextSha256": "a91b18cba496ed3017a42d20db1ff9c9536868637d262849c9bc7deb0f016e4a",
+        "htmlSha256": "468bc53a9276ebb2c10f6f4a6c7663ff014db0cabb0a1af824e21010220f7494",
+        "uriListSha256": "8acfed020484693df87ab8966b28e70aebc23b20ce7646d2456c798d03f9a278",
+        "linkCount": 1,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "security-01",
+      "category": "security",
+      "title": "security fixture 01",
+      "description": "Synthetic security clipboard case.",
+      "plainText": "Literal text: <script>alert(1)</script>",
+      "html": "<p>Literal text: &lt;script&gt;alert(1)&lt;/script&gt;</p>",
+      "clipboardHtml": "<p>Safe text<script>window.__clipboardLabExecuted=true</script></p>",
+      "expected": {
+        "plainTextSha256": "ed08ee61d293421a7b058e4498b1632c2ee4f4bd5c6bd7a6067c2f3697ac03ba",
+        "htmlSha256": "b23786a3102fad2f636d35646d598b4ff6800cc3cd9a584b8c5c1df6e7d1df03",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    },
+    {
+      "id": "security-02",
+      "category": "security",
+      "title": "security fixture 02",
+      "description": "Synthetic security clipboard case.",
+      "plainText": "Safe text",
+      "html": "<p><span data-fixture=\"safe\">Safe text</span></p>",
+      "clipboardHtml": "<p><span data-fixture=\"safe\">Safe text</span></p>",
+      "expected": {
+        "plainTextSha256": "4cd5d3b138b640784df68a1c7a8c8d93acfd82a02a347b0a75810eef91752f05",
+        "htmlSha256": "9d7de27416dda4ba9ff0856d3a1ea6e2a7a7e0f0f21198a1d9de6943e111c146",
+        "linkCount": 0,
+        "tableCount": 0,
+        "listCount": 0
+      }
+    }
+  ]
+}

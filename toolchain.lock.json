@@ -1,0 +1,20 @@
+{
+  "project_version": "0.1.0",
+  "browser": {
+    "name": "Firefox",
+    "tested_version": "154.0.1",
+    "scope": "macOS Desktop"
+  },
+  "automation": {
+    "name": "geckodriver",
+    "version": "0.36.0",
+    "source": "https://github.com/mozilla/geckodriver/releases/tag/v0.36.0"
+  },
+  "node": {
+    "tested_version": "24.16.0"
+  },
+  "notes": [
+    "The browser and automation driver are installed outside this repository.",
+    "The current version records a macOS-only validation snapshot."
+  ]
+}

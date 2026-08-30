@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-08",
+  "category": "rich-text",
+  "title": "rich text fixture 08",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Mixed languages",
+  "html": "<p><strong>English</strong> 中文 日本語 🧪</p>",
+  "expected": {
+    "plainTextSha256": "e0526cf91ca4c2ba9042beac4a05fcc053118f0e9313c1055cb1c5062849eea4",
+    "htmlSha256": "4f9c936408b70b131be5a92dd407b9e4331530363027dd7de43f835313bcedbf",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

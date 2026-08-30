@@ -1,0 +1,15 @@
+{
+  "id": "table-list-01",
+  "category": "table-list",
+  "title": "table list fixture 01",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "Simple table",
+  "html": "<table><thead><tr><th>Name</th><th>Value</th></tr></thead><tbody><tr><td>Alpha</td><td>1</td></tr></tbody></table>",
+  "expected": {
+    "plainTextSha256": "e904f8508c1e945b4ad9ca3893fb51b40cd1bf32eabb9d1fc51f1baf51c9f097",
+    "htmlSha256": "60088b56db1e8b8ce1ca538949b1afbe73c37804741126f10d0799c6b9e18e26",
+    "linkCount": 0,
+    "tableCount": 1,
+    "listCount": 0
+  }
+}

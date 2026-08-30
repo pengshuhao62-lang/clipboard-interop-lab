@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clipboard Interop Lab Test Page</title>
+    <link rel="stylesheet" href="./test-page.css" />
+  </head>
+  <body>
+    <main id="test-app">
+      <header>
+        <p class="eyebrow">Clipboard Interop Lab</p>
+        <h1>Firefox clipboard test page</h1>
+        <p class="warning">This page uses synthetic fixtures only. Running a test temporarily replaces the system clipboard and clears the test data when finished.</p>
+        <button id="clear-clipboard" type="button">Clear test clipboard</button>
+      </header>
+      <section id="fixture-controls" aria-live="polite"></section>
+      <section class="test-grid">
+        <article>
+          <h2>Source</h2>
+          <div id="source" class="source" tabindex="0" contenteditable="true" spellcheck="false" aria-label="Copy source"></div>
+        </article>
+        <article>
+          <h2>Textarea receiver</h2>
+          <textarea id="textarea-receiver" rows="9" aria-label="Textarea receiver"></textarea>
+        </article>
+        <article>
+          <h2>Rich-text receiver</h2>
+          <div id="editor-receiver" class="editor" contenteditable="true" aria-label="Rich-text receiver"></div>
+        </article>
+      </section>
+      <section>
+        <h2>Latest observation</h2>
+        <p id="page-status">Ready.</p>
+        <pre id="latest-result">No result yet.</pre>
+      </section>
+    </main>
+    <script type="module" src="./test-page.ts"></script>
+  </body>
+</html>

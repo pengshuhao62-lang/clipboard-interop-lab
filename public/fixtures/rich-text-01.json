@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-01",
+  "category": "rich-text",
+  "title": "rich text fixture 01",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Bold and italic",
+  "html": "<p><strong>Bold</strong> and <em>italic</em> text.</p>",
+  "expected": {
+    "plainTextSha256": "576f77bdfff2e48e69681fb6232a86c78e96540a8d17977d1ac04a84acb64b7e",
+    "htmlSha256": "2d7bd68700bb01dbd7b5ab7ba0bc274240b48e4de5c4795eeaf0bc0bf6534582",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

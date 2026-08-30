@@ -1,0 +1,16 @@
+{
+  "id": "plain-text-03",
+  "category": "plain-text",
+  "title": "plain text fixture 03",
+  "description": "Synthetic plain-text clipboard case.",
+  "plainText": "日本語のクリップボードテスト。",
+  "html": "<p>日本語のクリップボードテスト。</p>",
+  "keyboardTarget": "textarea",
+  "expected": {
+    "plainTextSha256": "76d154468a5d175346de82f47b52fe88116d53ad2509b53bb6cac8d556de1442",
+    "htmlSha256": "a9cb00f777e882c863840f2c1719d841ec6eedea492382a125b17c14e359ac7a",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

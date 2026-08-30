@@ -1,0 +1,42 @@
+name: Full Firefox clipboard matrix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  firefox:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build and package extension
+        run: npm run build && npm run package:extension
+      - name: Install geckodriver
+        run: |
+          mkdir -p "$RUNNER_TEMP/geckodriver"
+          curl --fail --location --silent --show-error \
+            https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-macos.tar.gz \
+            --output "$RUNNER_TEMP/geckodriver/geckodriver.tar.gz"
+          tar -xzf "$RUNNER_TEMP/geckodriver/geckodriver.tar.gz" -C "$RUNNER_TEMP/geckodriver"
+          chmod 755 "$RUNNER_TEMP/geckodriver/geckodriver"
+      - name: Run Firefox matrix
+        env:
+          GECKODRIVER: ${{ runner.temp }}/geckodriver/geckodriver
+        run: npm run test:firefox
+      - name: Upload sanitized report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clipboard-interop-lab-firefox-report
+          path: |
+            lab/runs/run.json
+            lab/runs/run.md
+          if-no-files-found: ignore

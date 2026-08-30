@@ -1,0 +1,16 @@
+{
+  "id": "plain-text-04",
+  "category": "plain-text",
+  "title": "plain text fixture 04",
+  "description": "Synthetic plain-text clipboard case.",
+  "plainText": "Emoji: 🧪 🚀 ✅",
+  "html": "<p>Emoji: 🧪 🚀 ✅</p>",
+  "keyboardTarget": "contenteditable",
+  "expected": {
+    "plainTextSha256": "d2b548ccb6fc9f9263db1b05ecb1acae2d8f9aa04a0928df25b18609d24f724e",
+    "htmlSha256": "4216bde74c1ed35526bdf7225b5dcaf96467f36231ef6255d9a626c6605edce3",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

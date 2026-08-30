@@ -1,0 +1,16 @@
+{
+  "id": "plain-text-06",
+  "category": "plain-text",
+  "title": "plain text fixture 06",
+  "description": "Synthetic plain-text clipboard case.",
+  "plainText": "Long text repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely ",
+  "html": "<p>Long text repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely repeated safely </p>",
+  "keyboardTarget": "contenteditable",
+  "expected": {
+    "plainTextSha256": "1ffc32418d2384c74dca563b2d1a2340448414568bc03a702bac727d11ce8fe4",
+    "htmlSha256": "4c7989b8ef6d9b90d17b2ae4042f8955ffa168816273f74ba348fe27542585ec",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

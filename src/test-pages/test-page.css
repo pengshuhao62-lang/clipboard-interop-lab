@@ -1,0 +1,18 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182238; background: #f6f8fc; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 60px; }
+h1 { margin: 0 0 8px; }
+h2 { font-size: 15px; }
+.eyebrow { color: #53688f; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 12px; }
+.warning { padding: 12px; border: 1px solid #efcf91; border-radius: 8px; background: #fff9eb; color: #684d19; }
+#fixture-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin: 18px 0; }
+.fixture-card { padding: 12px; border: 1px solid #dbe2ee; border-radius: 8px; background: white; }
+.fixture-card button { margin: 4px 4px 0 0; border: 1px solid #c4d1e7; border-radius: 6px; padding: 7px 9px; background: #fff; color: #234a9a; cursor: pointer; }
+.test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+article { padding: 12px; border: 1px solid #dbe2ee; border-radius: 8px; background: white; }
+.source, textarea, .editor { width: 100%; min-height: 180px; padding: 10px; border: 1px solid #bac6d9; border-radius: 6px; background: #fff; }
+.source:focus, textarea:focus, .editor:focus { outline: 3px solid #b9caff; }
+.editor { overflow: auto; }
+pre { min-height: 100px; white-space: pre-wrap; overflow: auto; padding: 12px; border-radius: 8px; background: #172033; color: #eef3ff; }
+@media (max-width: 800px) { .test-grid { grid-template-columns: 1fr; } }

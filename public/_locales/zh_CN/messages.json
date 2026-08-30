@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "剪贴板互操作实验室" },
+  "extensionDescription": { "message": "一个优先测试 Firefox 剪贴板兼容性和回归问题的实验室。" },
+  "sidebarTitle": { "message": "剪贴板互操作实验室" }
+}

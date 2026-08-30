@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clipboard Interop Lab</title>
+    <link rel="stylesheet" href="./sidebar.css" />
+  </head>
+  <body>
+    <main class="sidebar-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">Firefox test lab</p>
+          <h1 data-i18n="appName">Clipboard Interop Lab</h1>
+        </div>
+        <label class="locale-control">
+          <span class="visually-hidden" data-i18n="languageLabel">Language</span>
+          <select id="locale-select" aria-label="Language">
+            <option value="auto">Auto</option>
+            <option value="en-US">English</option>
+            <option value="zh-CN">简体中文</option>
+          </select>
+        </label>
+      </header>
+
+      <section class="notice warning" aria-live="polite">
+        <strong data-i18n="clipboardWarningTitle">System clipboard warning</strong>
+        <p data-i18n="clipboardWarningBody">Tests temporarily replace the system clipboard with synthetic data. The original clipboard is not read or restored.</p>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="panel-heading">
+          <div>
+            <h2 data-i18n="environmentTitle">Environment</h2>
+            <p id="environment-value">Firefox</p>
+          </div>
+          <span id="run-status" class="status-pill" data-i18n="ready">Ready</span>
+        </div>
+        <p class="muted" data-i18n="ordinaryPageNote">The main results measure ordinary webpage behavior without extension clipboard privileges.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2 data-i18n="fixturesTitle">Test fixtures</h2>
+            <p id="fixture-count">0</p>
+          </div>
+          <button id="select-all" class="button button-quiet" type="button" data-i18n="selectAll">Select all</button>
+        </div>
+        <div id="fixture-list" class="fixture-list" aria-live="polite"></div>
+      </section>
+
+      <section class="action-row">
+        <button id="start-selected" class="button button-primary" type="button" data-i18n="startSelected">Test selected</button>
+        <button id="start-all" class="button button-secondary" type="button" data-i18n="startAll">Start all tests</button>
+        <button id="cancel-run" class="button button-danger" type="button" disabled data-i18n="stop">Stop</button>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2 data-i18n="resultsTitle">Results</h2>
+          <button id="clear-results" class="button button-quiet" type="button" data-i18n="clear">Clear</button>
+        </div>
+        <div id="summary" class="summary-grid"></div>
+        <div id="results-list" class="results-list" aria-live="polite"></div>
+      </section>
+
+      <section class="action-row export-row">
+        <button id="export-json" class="button button-secondary" type="button" data-i18n="exportJson" disabled>Export JSON</button>
+        <button id="export-markdown" class="button button-secondary" type="button" data-i18n="exportMarkdown" disabled>Export Markdown</button>
+      </section>
+
+      <p id="footer-note" class="footer-note" data-i18n="footerNote">Clipboard Interop Lab is an independent Firefox-first test project.</p>
+    </main>
+    <script type="module" src="./sidebar.ts"></script>
+  </body>
+</html>

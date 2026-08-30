@@ -1,0 +1,16 @@
+{
+  "id": "security-02",
+  "category": "security",
+  "title": "security fixture 02",
+  "description": "Synthetic security clipboard case.",
+  "plainText": "Safe text",
+  "html": "<p><span data-fixture=\"safe\">Safe text</span></p>",
+  "clipboardHtml": "<p><span data-fixture=\"safe\">Safe text</span></p>",
+  "expected": {
+    "plainTextSha256": "4cd5d3b138b640784df68a1c7a8c8d93acfd82a02a347b0a75810eef91752f05",
+    "htmlSha256": "9d7de27416dda4ba9ff0856d3a1ea6e2a7a7e0f0f21198a1d9de6943e111c146",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

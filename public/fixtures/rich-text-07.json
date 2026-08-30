@@ -1,0 +1,15 @@
+{
+  "id": "rich-text-07",
+  "category": "rich-text",
+  "title": "rich text fixture 07",
+  "description": "Synthetic rich-text clipboard case.",
+  "plainText": "Inline code",
+  "html": "<p>Use <code>fixture()</code> in the example.</p>",
+  "expected": {
+    "plainTextSha256": "e767deee633e354511c1ec7863fe569bd960fcaf106459f37cc6d09bea7186da",
+    "htmlSha256": "e71260551506c2e421610136a31fff88d2fe9597512a5c9efbb3fa04c14514dc",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}

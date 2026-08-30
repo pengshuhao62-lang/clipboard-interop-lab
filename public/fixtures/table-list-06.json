@@ -1,0 +1,15 @@
+{
+  "id": "table-list-06",
+  "category": "table-list",
+  "title": "table list fixture 06",
+  "description": "Synthetic table-list clipboard case.",
+  "plainText": "Long table",
+  "html": "<table><tr><th>Column</th></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr><tr><td>Row</td></tr></table>",
+  "expected": {
+    "plainTextSha256": "e5af8230c368951b390378254f0503fa24d7aa8b0224629b5cc1197a70799a52",
+    "htmlSha256": "b064d01a8fdf06f2d303ecd1080079f938a0d72df3615d28054f8ce18c8896c4",
+    "linkCount": 0,
+    "tableCount": 1,
+    "listCount": 0
+  }
+}

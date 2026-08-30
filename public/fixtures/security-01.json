@@ -1,0 +1,16 @@
+{
+  "id": "security-01",
+  "category": "security",
+  "title": "security fixture 01",
+  "description": "Synthetic security clipboard case.",
+  "plainText": "Literal text: <script>alert(1)</script>",
+  "html": "<p>Literal text: &lt;script&gt;alert(1)&lt;/script&gt;</p>",
+  "clipboardHtml": "<p>Safe text<script>window.__clipboardLabExecuted=true</script></p>",
+  "expected": {
+    "plainTextSha256": "ed08ee61d293421a7b058e4498b1632c2ee4f4bd5c6bd7a6067c2f3697ac03ba",
+    "htmlSha256": "b23786a3102fad2f636d35646d598b4ff6800cc3cd9a584b8c5c1df6e7d1df03",
+    "linkCount": 0,
+    "tableCount": 0,
+    "listCount": 0
+  }
+}
